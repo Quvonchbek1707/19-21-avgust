@@ -1,0 +1,32 @@
+// // Task 1
+
+// function findMaxOfThree(a, b, c){
+//     console.log(Math.max(a, b, c))
+// }
+// findMaxOfThree(12, 45, 30)
+
+
+// // Task 2
+
+// function checkStringLength(str){
+//     console.log(str.length%2===0? "Juft uzunlik":"Toq uzunlik")
+// }
+// checkStringLength("hello")
+
+// // Task 3
+
+// function chekDigitSum(n){
+//     let sum = 0;
+//     while(n>0){
+//         sum+=n%10
+//         n=Math.floor(n/10)
+//     }
+//     if(sum<10){
+//         console.log("kichik")
+//     }else if(sum>20){
+//         console.log("katta")
+//     }else{
+//         console.log("o'rtacha")
+//     }
+// }
+// chekDigitSum(583)

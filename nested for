@@ -1,0 +1,37 @@
+// // Task 1
+// let N = Number(prompt("N sonini bering: "));
+
+// let triangle = [];
+
+// for (let i = 0; i < N; i++) {
+//     triangle[i] = [];
+//     let row = [];
+//     for (let j = 0; j <= i; j++) {
+//         if (j === 0 || j === i) {
+//             triangle[i][j] = 1;
+//         } else {
+//             triangle[i][j] = triangle[i - 1][j - 1] + triangle[i - 1][j];
+//         }
+//         row.push(triangle[i][j]);
+//     }
+//     console.log(row.join(" "));
+// }
+
+
+// // Task 2
+// let jadval = [];
+
+// for (let i = 2; i < 10; i++) {
+//     for (let j = 1; j <= 10; j++) {
+//         jadval.push(`${i} x ${j} = ${i * j}`);
+//     }
+// }
+// console.log(jadval.join("\n"));
+
+
+// // Task 3
+
+// let y = Number(prompt("son bering: "))
+// for(let t=1; t<=y; t++){
+//     console.log("*".repeat(t))
+// }
